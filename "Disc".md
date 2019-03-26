@@ -1,6 +1,6 @@
 Welcome to the Symmetric-Social-Network-ECE366 wiki!
 
-The song-sharing symmetric SNS platform, Disc, have the following functionalities:
+The song-sharing symmetric SNS platform, ### Disc, have the following functionalities:
 ●	Users can create accounts and log in and out of the website 
 ●	Users can edit their publicly displayed profile (at least 3 fields)
 ●	Users can send requests to connect with other users
