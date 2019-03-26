@@ -1,3 +1,5 @@
+
+***
 Welcome to the Symmetric-Social-Network-ECE366 wiki!
 
 The song-sharing symmetric SNS platform, ### Disc, have the following functionalities:
